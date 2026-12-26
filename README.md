@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Bassel Aqeel
 
-<!--
-**BasselAqeel00/BasselAqeel00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at Jordan University of Science and Technology (JUST), competitive programmer, and **Coach at the JUST ACM Student Chapter**. I focus on **C/C++, low-level systems, and algorithms**, and I use GitHub to build practical developer tools and hands-on engineering projects.
 
-Here are some ideas to get you started:
+### Achievements
+* **JCPC 2026:** 10th Place & Bronze Medal (ACPC Qualifier) — Team *Bateekha*
+* **JFCC (Jordan Freshmen Contest):** 1st Place (11/14 problems solved)
+* **Codeforces:** Pupil · 400+ problems solved
+* **JUST ACM Student Chapter:** Competitive Programming Coach
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Projects
+* **[CHIP-8 Emulator](https://github.com/baselaqeel00/chip-8-emulator)** — Emulator built in C/C++ exploring low-level architecture and instruction decoding.
+* **Foxy the Fox** *(Unity, C# · published on Itch.io)* — A 2D platformer with **250+ downloads**, originally built early in my coding journey and slated for a refactored remake focused on cleaner architecture and physics.
+
+### Languages & Tools
+* **Languages:** C, C++, C#, HTML, CSS, JavaScript
+* **Tools & Environments:** Linux, Git, GitHub, VS Code, Visual Studio, Unity, Arduino IDE
+
+### Connect
+* **Email:** baselaqeel00@gmail.com
+* **GitHub:** [@baselaqeel00](https://github.com/baselaqeel00)
