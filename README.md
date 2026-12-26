@@ -4,9 +4,9 @@ Computer Science student at Jordan University of Science and Technology (JUST), 
 
 ### Achievements
 * **JCPC 2026:** 10th Place & Bronze Medal (ACPC Qualifier) — Team *Bateekha*
-* **JFCC ( Jordan Freshers Coding Cup 2026 ):** 1st Place (11/14 problems solved)
+* **JFCC (Jordan Freshers Coding Cup 2026):** 1st Place (11/14 problems solved)
 * **Codeforces:** [![Codeforces](https://img.shields.io/badge/Basel__Aqeel-pupil,_1236-008000?logo=codeforces&logoColor=white)](https://codeforces.com/profile/Basel_Aqeel) · 550+ problems solved
-* * **JUST ACM Student Chapter:** Competitive Programming Coach
+* **JUST ACM Student Chapter:** Competitive Programming Coach
 
 ### Featured Projects
 * **[CHIP-8 Emulator](https://github.com/basselaqeel00/chip-8-emulator)** — Emulator built in C/C++ exploring low-level architecture and instruction decoding.
