@@ -5,12 +5,13 @@ Computer Science student at Jordan University of Science and Technology (JUST), 
 ### Achievements
 * **JCPC 2026:** 10th Place & Bronze Medal (ACPC Qualifier) — Team *Bateekha*
 * **JFCC ( Jordan Freshers Coding Cup 2026 ):** 1st Place (11/14 problems solved)
-* **Codeforces:** [![Codeforces](https://cf.leed.at?id=Basel_Aqeel)](https://codeforces.com/profile/Basel_Aqeel)
-* **JUST ACM Student Chapter:** Competitive Programming Coach
+* **Codeforces:** [![Codeforces](https://img.shields.io/badge/Basel__Aqeel-pupil,_1236-008000?logo=codeforces&logoColor=white)](https://codeforces.com/profile/Basel_Aqeel) · 400+ problems solved
+* * **JUST ACM Student Chapter:** Competitive Programming Coach
 
 ### Featured Projects
-* **[CHIP-8 Emulator](https://github.com/baselaqeel00/chip-8-emulator)** — Emulator built in C/C++ exploring low-level architecture and instruction decoding.
+* **[CHIP-8 Emulator](https://github.com/basselaqeel00/chip-8-emulator)** — Emulator built in C/C++ exploring low-level architecture and instruction decoding.
 * **[Foxy the Fox](https://basel-aqeel.itch.io/foxy)** *(Unity, C# · published on Itch.io)* — A 2D platformer with **250+ downloads**, originally built early in my coding journey and slated for a refactored remake focused on cleaner architecture and physics.
+* * **[MACS Engineering Consulting Website](https://macs-consult.com)** *([Source Code](https://github.com/basselaqeel00/MACS-Corporate-Website-Public))* — Responsive corporate website for MACS Engineering Consulting, built with HTML5, CSS3, and JavaScript.
   
 ### Languages & Tools
 * **Languages:** C, C++, C#, HTML, CSS, JavaScript
