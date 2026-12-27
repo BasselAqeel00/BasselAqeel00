@@ -5,7 +5,7 @@ Computer Science student at Jordan University of Science and Technology (JUST), 
 ### Achievements
 * **JCPC 2026:** 10th Place & Bronze Medal (ACPC Qualifier) — Team *Bateekha*
 * **JFCC (Jordan Freshers Coding Cup 2026):** 1st Place (11/14 problems solved)
-* **Codeforces:** [![Codeforces](https://img.shields.io/badge/Basel__Aqeel-pupil,_1236-008000?logo=codeforces&logoColor=white)](https://codeforces.com/profile/Basel_Aqeel) · 550+ problems solved
+* Codeforces: [![Codeforces](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcodeforces.com%2Fapi%2Fuser.info%3Fhandles%3DBasel_Aqeel&query=%24.result%5B0%5D%5B%27rank%27%2C%27rating%27%5D&label=Basel_Aqeel&color=008000&logo=codeforces&logoColor=white&cacheSeconds=3600)](https://codeforces.com/profile/Basel_Aqeel) · 550+ problems solved
 * **JUST ACM Student Chapter:** Competitive Programming Coach
 
 ### Featured Projects
@@ -18,5 +18,5 @@ Computer Science student at Jordan University of Science and Technology (JUST), 
 * **Tools & Environments:** Linux, Git, GitHub, VS Code, Visual Studio, Unity, Arduino IDE
 
 ### Connect
-* **Email:** basselaqeel00@gmail.com
+* **Email:** baselaqeel00@gmail.com
 * **GitHub:** [@basselaqeel00](https://github.com/basselaqeel00)
